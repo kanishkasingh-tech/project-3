@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            color: aqua;
+            border: 10px;
+            margin: 20px;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body style="text-align: center;">
+    <div style="border: 10px solid black;">
+    <h1>facebook</h1>
+    <h3>log in to facebook</h3>
+    
+    <div class="box" style="border: 5px;color: darkkhaki;"><form style="width: 300px; margin: 20px auto; font-family: Arial, sans-serif;">
+  <label style="font-weight: bold; display: block; margin-bottom: 6px;" for="name"></label>
+  <input 
+    type="text" 
+    id="name" 
+    name="email adress" 
+    placeholder="email adress" 
+    style="width: 100%; padding: 8px; border: 2px solid #4CAF50; background-color: #e8f5e9; color: #333; margin-bottom: 15px;"
+  /></div>
+    <div class="box"><form style="width: 300px; margin: 20px auto; font-family: Arial, sans-serif;">
+  <label style="font-weight: bold; display: block; margin-bottom: 6px;" for="name"></label>
+  <input 
+    type="password" 
+    id="password" 
+    name="password" 
+    placeholder="password" 
+    style="width: 100%; padding: 8px; border: 2px solid #4CAF50; background-color: #e8f5e9; color: #333; margin-bottom: 15px;"
+  /></div>
+     <button 
+    type="submit" 
+    style="width: 100%; padding: 8px; background-color: #673ab7; color: white; font-weight: bold; border: none; cursor: pointer;"
+  >
+    Log In
+    </button>
+    </div>
+</body>
+</html>
+
+
